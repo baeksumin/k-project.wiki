@@ -1,6 +1,7 @@
 
 <br>
 
+- [GA를 이용한 보조지표 파라미터 최적화](https://github.com/baeksumin/k-project/wiki/GA%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%B3%B4%EC%A1%B0%EC%A7%80%ED%91%9C-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 - 클라우드 컴퓨팅을 이용한 대용량 주가데이터 사전 병렬 처리
 
